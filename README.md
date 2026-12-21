@@ -2,9 +2,9 @@
 
 I'm an analyst programmer in Juneau, Alaska. I build web applications and work with geographic data using Python, TypeScript, and SQL.
 
-## [Green Herring](https://github.com/strongdan/green-herring)
+## Public Projects
 
-A suspended user can't log in. The test passes. What happens if they're already signed in?
+### [Green Herring](https://github.com/strongdan/green-herring)
 
 I built Green Herring to explore how code can pass its tests and still break a written rule. In one experiment, an AI model reviewed 1,536 simulated project records and suggested fixes. I used Python and Git to replay the changes locally and check what happened when the rule changed.
 
